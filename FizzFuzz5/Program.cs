@@ -1,0 +1,36 @@
+﻿using System;
+
+namespace inl5
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            for(int i = 0; i <= 100; i++)
+            {
+                if(i%3 == 0 && i%5 == 0)
+                {
+                    Console.Write("FizzBuzz");
+                    Console.Write(" ");
+                }
+                else if(i % 3 == 0)
+                {
+                    Console.Write("Fizz");
+                    Console.Write(" ");
+                }
+                else if (i % 5 == 0)
+                {
+                    Console.Write("Buzz");
+                    Console.Write(" ");
+                }
+                else
+                {
+                    Console.Write(i);
+                    Console.Write(" ");
+                }
+               
+            }
+        }
+
+    }
+}
